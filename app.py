@@ -108,5 +108,5 @@ app = gr.ChatInterface(
         max_lines=3
     )
 )
-app.launch(server_name="0.0.0.0",
-server_port=int(os.environ.get("PORT",7860)
+app.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
+app.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
