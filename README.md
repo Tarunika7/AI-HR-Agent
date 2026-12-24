@@ -1,15 +1,18 @@
-# AI-Powered HR Agent
+# AI HR Agent 🤖
+
+An AI-powered HR assistant built using Python, Gradio, and Groq API.
 
 ## Project Overview
-The AI-Powered HR Agent is an intelligent chatbot designed to answer employee questions using company HR policy documents.
+The AI HR Agent helps employees get quick answers to company HR-related questions using company HR policy documents.
 
 ## Features
-- Answers questions using an HR policy PDF.
-- Extracts text from PDF documents.
-- Uses a Groq-powered language model.
-- Supports conversational follow-up questions.
-- Provides information about leave policies, working hours, attendance and company rules.
-- Avoids inventing answers when information is unavailable in the policy.
+- AI-powered chatbot
+- PDF-based HR policy information
+- Annual and sick leave queries
+- Company working hours information
+- CEO-related queries
+- Interactive Gradio interface
+- Online deployment using Render
 
 ## Technologies Used
 - Python
@@ -17,18 +20,18 @@ The AI-Powered HR Agent is an intelligent chatbot designed to answer employee qu
 - Groq API
 - LangChain
 - PyPDF
+- GitHub
+- Render
 
-## How It Works
-1. The application reads the HR policy PDF.
-2. Employees enter their HR-related questions.
-3. The language model processes the policy and question.
-4. The chatbot generates a policy-based response.
+## Example Questions
+- How many annual leave days are available?
+- How many sick leave days are available?
+- Who is the CEO?
+- What are the working hours?
 
-## Future Improvements
-- Support multiple HR policy documents.
-- Add employee authentication.
-- Improve chatbot interface.
-- Deploy the application online.
+## Live Demo
+Add your Render URL here.
 
 ## Developer
 R. Tarunika
+B.Tech Information Technology
